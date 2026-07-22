@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jędrzej Maćkowiak | Student of Life</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation / Header -->
+  <header class="header">
+    <nav class="nav">
+      <a href="#" class="logo">JM.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>Hi, I'm <span class="highlight">Jędrek</span>.</h1>
+      <p>I study as much as I can.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container about-container">
+        <div class="about-image">
+          <!-- Replace this URL with your own photo -->
+          <img src="https://scontent-waw2-2.xx.fbcdn.net/v/t39.30808-6/724869875_959664717071540_3761197484817838781_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=103&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=mH0my4sMm9YQ7kNvwGq2OtF&_nc_oc=AdpuYyNwrpxWt7C6Pbt-pBkuOc1J-ukkSSE6nzHhHtlr-MKeijkoLRFobhLRV6J97FE&_nc_zt=23&_nc_ht=scontent-waw2-2.xx&_nc_gid=VF_ZBy86oJqp2-OtFg0RWw&_nc_ss=7a2a8&oh=00_AQBgSbImKzxu7JU8YzK9l9DQ301oZoGZgWUAqhwkDUj9hQ&oe=6A652759" alt="Profile picture of Alex Morgan">
+        </div>
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>
+            Hello! I'm a student at Politechnika Wrocławska. I play basketball and code a little. I want to land a job at high-end tech company. Root for my success!
+			</p>
+          </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-alt">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        
+        <div class="project-grid">
+          <!-- Project Card 1 -->
+          <article class="card">
+            <h3>Password checker</h3>
+            <p>A simple code of app that checks if password is correct.</p>
+            <div class="card-links">
+              <a href="https://github.com/jedrusjestem/password_checker/blob/main/test.cpp" target="_blank" class="btn-link">Code</a>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="card">
+            <h3>Gif</h3>
+            <p>A code of gif that is created in python language.</p>
+            <div class="card-links">
+              <a href="https://github.com/jedrusjestem/gif_python/tree/main/gifp" target="_blank" class="btn-link">Code</a>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="card">
+            <h3>Link tree</h3>
+            <p>A link tree of mine.</p>
+            <div class="card-links">
+              <a href="https://github.com/jedrusjestem/link-tree/blob/main/link-tree.html" target="_blank" class="btn-link">Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container text-center">
+        <h2>Get In Touch</h2>
+        <p class="subtitle">Have a question or want to work together?</p>
+
+        <form class="contact-form" action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your Name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="socials">
+          <a href="https://github.com/jedrusjestem" target='_blank'>GitHub</a>
+          <a href="https://www.instagram.com/jedrekpl/" target='_blank'>Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Jędrzej Maćkowiak. Built with HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>
